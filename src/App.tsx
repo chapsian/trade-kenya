@@ -201,7 +201,7 @@ export default function App() {
               <div className="lg:col-span-8 flex flex-col justify-between">
                 <div>
                   <p className="text-sm font-semibold text-teal-700 mb-2">
-                    www.tradekenya.co.ke · Official Kenyan B2B Export Portal
+                    www.tradekenya.co.ke · Leading Kenyan B2B Export Portal
                   </p>
                   <h1 className="text-3xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.12] text-balance">
                     Discover and Source Verified Kenyan Export Products
